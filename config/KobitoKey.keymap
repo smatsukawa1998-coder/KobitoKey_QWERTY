@@ -1829,7 +1829,7 @@
         layer1 {
             bindings = <
 &kp Q   &kp W   &kp E      &kp R        &kp T   &kp Y   &kp U        &kp I         &kp O   &kp P
-&kp A   &kp S   &kp D      &kp F        &kp G   &kp H   &kp J        &kp K         &kp L   &kp V
+&kp H   &kp K   &kp D      &kp F        &kp G   &kp H   &kp J        &kp K         &kp L   &kp V
 &kp Z   &kp X   &kp C      &kp V        &kp B   &kp N   &kp M        &kp J         &kp X   &kp Z
 &trans  &trans  &kp LCTRL  &lt 4 SPACE  &trans  &trans  &lt 5 ENTER  &kp LEFT_WIN  &trans  &trans
             >;
